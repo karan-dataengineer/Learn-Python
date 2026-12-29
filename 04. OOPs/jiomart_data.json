@@ -1,0 +1,43 @@
+{
+    "store_name": "JioMart Digital & Smart Bazaar",
+    "orders": [
+        {
+            "order_id": 101,
+            "customer_name": "Bhavesh",
+            "category": "Grocery",
+            "items": [
+                {
+                    "sku": "SKU-101",
+                    "name": "Aashirvaad Atta 5kg",
+                    "price": 240,
+                    "qty": 1
+                },
+                {
+                    "sku": "SKU-102",
+                    "name": "Toor Dal 3kg",
+                    "price": 220,
+                    "qty": 1
+                }
+            ]
+        },
+        {
+            "order_id": 102,
+            "customer_name": "Anand",
+            "category": "Electronics",
+            "items": [
+                {
+                    "sku": "SKU-201",
+                    "name": "Smartphone",
+                    "price": 10000,
+                    "qty": 1
+                },
+                {
+                    "sku": "SKU-202",
+                    "name": "Alexa",
+                    "price": 3500,
+                    "qty": 1
+                }
+            ]
+        }
+    ]
+}
